@@ -4,9 +4,39 @@
 
 > **Ovia Inc fork of [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui).**
 >
-> **Modifications by Ovia Inc:** this reference note, added November 2026 as part of the collection-wide documentation pass. In November 2026 we synced this fork with upstream and aligned the README to upstream before re-applying this header. The expanded Ovia README treatment (Ovia section, story, topics and description) follows in the daily improvement queue.
+> **Modifications by Ovia Inc:** the Ovia header (this section), added December 2026. The earlier reference note from November 2026 was replaced in a sync and is restored here in full form.
 >
-> Upstream code and content are otherwise unchanged from upstream except where a later commit says so. Credit to the upstream A2UI project and its contributors; the upstream project is licensed under the Apache-2.0 license.
+> Upstream code and content are otherwise unchanged from upstream except where a later commit says so. Credit for A2UI itself belongs to the upstream project and its contributors.
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+## Version française: section Ovia
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
+
+## Versión en español: sección Ovia
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin.
+
+## What this is
+
+A2UI (Agent-to-User Interface) is an open source generative UI framework from the upstream project: a protocol for streaming dynamic user interfaces from an agent to a client at low latency, with native renderers for Lit, React, Angular, Flutter and SwiftUI, and agent SDKs in Python, TypeScript, Dart and Swift. The agent describes the interface as data rather than code, the client renders it with its own native components, and a schema keeps the agent inside declared capability boundaries.
+
+## Story
+
+We keep this fork because agent interfaces are part of the work: OVIA builds systems where an agent answers, books, quotes and follows up, and those exchanges often need more than text. A protocol that lets the agent offer a form, a schedule or a set of choices as native interface elements, rendered by the client the person already trusts, is the shape we want for that layer. A2UI is the most complete open implementation of that idea we have found, and the fork keeps it in the collection for study and for interface work in agent builds.
+
+## Modifications by Ovia Inc
+
+Documentation only: this header. No upstream code is changed in this pass.
+
+## Sync status
+
+Forked from a2ui-project/a2ui and synced to upstream in November 2026. The expanded header added then was lost in that sync; this pass restores it in full form.
+
+## Licence
+
+Upstream licence: Apache-2.0, preserved in the LICENSE file. This header is documentation by Ovia Inc.
 
 ---
 
